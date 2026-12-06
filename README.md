@@ -69,7 +69,7 @@ End to End Sales Data Analysis Mini Project/
    ```bash
    pip install pandas matplotlib jupyter
    ```
-3. Open `End-to-End Sales Data Analysis .ipynb` and run all cells.
+3. Open `End-to-End Sales Data Analysis .ipynb` and run all cells
 
 ## License
 
